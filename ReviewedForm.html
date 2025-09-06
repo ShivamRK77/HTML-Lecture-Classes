@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-data Form</title>
+</head>
+<body>
+
+    <h1>Bio-data Form</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" size="30">
+            <br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="50"></textarea>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            <label for="nationality">Nationality:</label><br>
+            <select id="nationality" name="nationality">
+                <option value="">--Select--</option>
+                <option value="Indian">Indian</option>
+                <option value="American">American</option>
+                <option value="British">British</option>
+                <option value="Other">Other</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" size="30">
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" size="30">
+        </fieldset>
+
+        <fieldset>
+            <legend>Skills & Interests</legend>
+
+            <label>Skill Sets Known:</label><br>
+            <input type="checkbox" id="c" name="skills" value="C">
+            <label for="c">C</label><br>
+            <input type="checkbox" id="cpp" name="skills" value="C++">
+            <label for="cpp">C++</label><br>
+            <input type="checkbox" id="java" name="skills" value="Java">
+            <label for="java">Java</label><br>
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label>
+            <br><br>
+
+            <label for="extracurricular">Extra-curricular Activities:</label><br>
+            <textarea id="extracurricular" name="extracurricular" rows="4" cols="50"></textarea>
+        </fieldset>
+        
+        <br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

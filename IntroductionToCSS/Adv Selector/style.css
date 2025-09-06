@@ -1,0 +1,82 @@
+div  p{
+    color: green;
+}
+p#spclPara{
+    color: aqua;
+}
+
+#spclPara{
+
+    color: brown;
+}
+
+/* child Selector */
+
+li{
+    color: blueviolet;
+
+}
+
+ul>li{
+    color: blueviolet;
+}
+
+/* id > attribute > class > element > universal  */
+
+#city{
+    color: greenyellow;
+}
+
+li#city+li{
+    color: darkblue;
+}
+/* pseudo class  */
+li+li{
+    color: aquamarine;
+}
+/* general sibling  */
+
+li#city~li{
+    color: blueviolet;
+}
+
+
+
+nav{
+    background-color: black;
+    height: 50px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* l- link  v - visited h a  */
+
+nav a{
+    margin-left: 40px;
+    /* margin-top: ; */
+}
+
+nav a:hover{
+    color: yellow;
+}
+nav link{
+    color: white;
+}
+
+nav a:active{
+    color: red;
+}
+ol li:first-child{
+    color: aquamarine;
+
+}
+ol li:last-child{
+    color: brown;
+}
+
+ol li:nth-child(2n+1){
+    color: brown;
+}

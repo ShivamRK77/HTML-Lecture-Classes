@@ -1,0 +1,49 @@
+/* element selector */
+
+p{
+    color: red;
+}
+
+p{
+    color: blue;
+}
+
+/* Class Selector */
+
+.para{
+
+color: aqua;
+}
+.abc{
+
+    color: brown;
+}
+
+/* id selector */
+
+#spclPara{
+
+    color: violet;
+}
+
+/* id > class > element */
+
+/* Universal Selector */
+
+*{
+
+margin: 0;
+padding: 0;
+
+}
+/*attribue selector*/
+
+a [href="https://www.google.com/"]{
+    color: aquamarine;
+}
+
+/* id > attribute > class > element > universal */
+
+
+
+
